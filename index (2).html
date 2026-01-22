@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>باقة نسيم | Naseem Package</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        sea: {
+                            deep: '#001219',
+                            blue: '#003554',
+                            turquoise: '#005f73',
+                            accent: '#0a9396',
+                            bright: '#94d2bd'
+                        }
+                    },
+                    animation: {
+                        'glow': 'glow 3s ease-in-out infinite',
+                        'float': 'float 5s ease-in-out infinite',
+                        'fadeInUp': 'fadeInUp 1s ease-out forwards',
+                    },
+                    keyframes: {
+                        glow: {
+                            '0%, 100%': { boxShadow: '0 0 10px rgba(10, 147, 150, 0.3), inset 0 0 5px rgba(10, 147, 150, 0.2)' },
+                            '50%': { boxShadow: '0 0 25px rgba(148, 210, 189, 0.6), inset 0 0 10px rgba(148, 210, 189, 0.3)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(40px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(180deg, #001219 0%, #003554 50%, #005f73 100%);
+            color: #e9ecef;
+            min-height: 100vh;
+            scroll-behavior: smooth;
+        }
+        .glass-panel {
+            background: rgba(0, 53, 84, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(148, 210, 189, 0.1);
+        }
+        .logo-frame {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(8px);
+            border: 2px solid rgba(148, 210, 189, 0.3);
+            border-radius: 20px;
+            padding: 10px;
+            display: inline-block;
+        }
+        .logo-img {
+            width: 110px;
+            height: 110px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+        .watermark {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            z-index: 100;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .watermark:hover {
+            transform: scale(1.15) rotate(5deg);
+        }
+        .whatsapp-btn {
+            background-color: #25D366;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(37, 211, 102, 0.4);
+        }
+        .motion-section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .motion-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="relative">
+
+    <!-- Floating Watermark -->
+    <a href="https://shera3agency.com/" target="_blank" rel="noopener noreferrer" class="watermark animate-float">
+        <div class="logo-frame animate-glow">
+            <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Shera3 Logo" class="w-14 h-14 object-cover rounded-lg">
+        </div>
+    </a>
+
+    <!-- Header / Cover Section -->
+    <header class="pt-24 pb-20 px-6 text-center animate-fadeInUp">
+        <div class="mb-10 animate-float">
+            <div class="logo-frame animate-glow shadow-2xl">
+                <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Naseem Logo" class="logo-img">
+            </div>
+        </div>
+        <h1 class="text-5xl md:text-8xl font-black text-sea-bright mb-6 tracking-tight">باقة نسيم</h1>
+        <p class="text-xl md:text-3xl font-light text-gray-300 max-w-3xl mx-auto leading-relaxed">
+            إدارة حسابات التواصل الاجتماعي والحملات الإعلانية
+        </p>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 pb-24 space-y-24">
+
+        <!-- Introduction Section -->
+        <section class="motion-section glass-panel p-10 md:p-16 rounded-[40px] text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-sea-accent/10 blur-3xl rounded-full"></div>
+            <h2 class="text-4xl font-bold text-sea-accent mb-8">عن الباقة</h2>
+            <p class="text-xl text-gray-200 leading-loose mb-10">
+                تم تصميم باقة نسيم لمساعدة الأنشطة التجارية على بناء حضور رقمي قوي واحترافي على منصات التواصل الاجتماعي، وتحقيق نتائج فعلية من الحملات الإعلانية الممولة، بما يدعم أهداف النمو وزيادة المبيعات. تعتمد الباقة على وضع استراتيجية متكاملة تجمع بين المحتوى التسويقي الفعّال والإعلانات المدروسة، مع متابعة وتحسين مستمر لضمان تحقيق أفضل عائد ممكن.
+            </p>
+            <a href="https://wa.me/966552809979" target="_blank" rel="noopener noreferrer" class="whatsapp-btn text-white font-bold py-5 px-12 rounded-full gap-4 text-xl shadow-2xl">
+                <span>ابدأ رحلة النجاح الآن</span>
+            </a>
+        </section>
+
+        <!-- Social Media Section -->
+        <section class="space-y-12">
+            <div class="motion-section flex items-center gap-6 mb-8">
+                <div class="h-1.5 w-16 bg-sea-accent rounded-full"></div>
+                <h2 class="text-4xl font-bold text-sea-bright">أولاً: إدارة حسابات التواصل الاجتماعي</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="motion-section glass-panel p-8 rounded-3xl border-r-4 border-sea-accent">
+                    <p class="text-gray-200 leading-relaxed">• دراسة النشاط التجاري وفهم طبيعة المنتجات أو الخدمات المقدمة</p>
+                </div>
+                <div class="motion-section glass-panel p-8 rounded-3xl border-r-4 border-sea-accent">
+                    <p class="text-gray-200 leading-relaxed">• تحليل السوق والمنافسين لتحديد الفرص ونقاط التميز</p>
+                </div>
+                <div class="motion-section glass-panel p-8 rounded-3xl border-r-4 border-sea-accent">
+                    <p class="text-gray-200 leading-relaxed">• إعداد استراتيجية محتوى متكاملة تتماشى مع أهداف العلامة التجارية</p>
+                </div>
+                <div class="motion-section glass-panel p-8 rounded-3xl border-r-4 border-sea-accent">
+                    <p class="text-gray-200 leading-relaxed">• كتابة محتوى تسويقي احترافي يركز على بناء الثقة وتعزيز القرار الشرائي</p>
+                </div>
+                <div class="motion-section glass-panel p-8 rounded-3xl border-r-4 border-sea-accent">
+                    <p class="text-gray-200 leading-relaxed">• إدارة الحسابات باحترافية والحفاظ على الهوية الرقمية للعلامة التجارية</p>
+                </div>
+                <div class="motion-section glass-panel p-8 rounded-3xl border-r-4 border-sea-accent">
+                    <p class="text-gray-200 leading-relaxed">• متابعة التفاعل مع الجمهور والرد على الرسائل والتعليقات بأسلوب احترافي</p>
+                </div>
+                <div class="motion-section glass-panel p-8 rounded-3xl border-r-4 border-sea-accent">
+                    <p class="text-gray-200 leading-relaxed">• تحسين أسلوب التواصل مع العملاء وتعزيز تجربة المستخدم</p>
+                </div>
+                <div class="motion-section glass-panel p-8 rounded-3xl border-r-4 border-sea-accent">
+                    <p class="text-gray-200 leading-relaxed">• تطوير المحتوى بشكل مستمر بناءً على نتائج الأداء وتحليل التفاعل</p>
+                </div>
+                <div class="motion-section glass-panel p-8 rounded-3xl border-r-4 border-sea-accent md:col-span-2">
+                    <p class="text-gray-200 leading-relaxed">• متابعة مؤشرات الأداء وقياس تطور الحسابات بشكل دوري</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ads Management Section -->
+        <section class="space-y-12">
+            <div class="motion-section flex items-center gap-6 mb-8">
+                <div class="h-1.5 w-16 bg-sea-accent rounded-full"></div>
+                <h2 class="text-4xl font-bold text-sea-bright">ثانياً: إدارة الحملات الإعلانية الممولة</h2>
+            </div>
+            <div class="motion-section glass-panel p-10 rounded-[40px] space-y-8">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                    <div class="flex items-start gap-4 p-4 hover:bg-white/5 rounded-xl transition-all">
+                        <div class="w-2 h-2 rounded-full bg-sea-accent mt-2.5"></div>
+                        <p class="text-gray-300">دراسة تفصيلية للمنتج أو الخدمة قبل إطلاق الحملات</p>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 hover:bg-white/5 rounded-xl transition-all">
+                        <div class="w-2 h-2 rounded-full bg-sea-accent mt-2.5"></div>
+                        <p class="text-gray-300">تحديد الفئة المستهدفة بدقة وفقًا لطبيعة النشاط التجاري</p>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 hover:bg-white/5 rounded-xl transition-all">
+                        <div class="w-2 h-2 rounded-full bg-sea-accent mt-2.5"></div>
+                        <p class="text-gray-300">اختيار المنصات الإعلانية الأنسب لتحقيق الأهداف المطلوبة</p>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 hover:bg-white/5 rounded-xl transition-all">
+                        <div class="w-2 h-2 rounded-full bg-sea-accent mt-2.5"></div>
+                        <p class="text-gray-300">إعداد وإدارة الحملات الإعلانية وفق أهداف واضحة (زيادة الوعي – التفاعل – الرسائل – المبيعات)</p>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 hover:bg-white/5 rounded-xl transition-all">
+                        <div class="w-2 h-2 rounded-full bg-sea-accent mt-2.5"></div>
+                        <p class="text-gray-300">اختبار الاستراتيجيات المختلفة للوصول إلى أفضل النتائج</p>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 hover:bg-white/5 rounded-xl transition-all">
+                        <div class="w-2 h-2 rounded-full bg-sea-accent mt-2.5"></div>
+                        <p class="text-gray-300">تحسين أداء الحملات بشكل مستمر وتقليل تكلفة الاكتساب</p>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 hover:bg-white/5 rounded-xl transition-all">
+                        <div class="w-2 h-2 rounded-full bg-sea-accent mt-2.5"></div>
+                        <p class="text-gray-300">متابعة يومية للحملات واتخاذ القرارات اللازمة في الوقت المناسب</p>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 hover:bg-white/5 rounded-xl transition-all">
+                        <div class="w-2 h-2 rounded-full bg-sea-accent mt-2.5"></div>
+                        <p class="text-gray-300">إعداد تقارير دورية توضح أداء الحملات والنتائج المحققة</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Goals Section -->
+        <section class="text-center">
+            <h2 class="motion-section text-4xl font-bold text-sea-accent mb-16">أهداف باقة نسيم</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="motion-section glass-panel p-8 rounded-3xl">
+                    <h4 class="text-2xl font-bold text-white mb-4">تعزيز الوعي</h4>
+                    <p class="text-gray-400">بناء حضور لا يُنسى لعلامتك التجارية في أذهان الجمهور المستهدف.</p>
+                </div>
+                <div class="motion-section glass-panel p-8 rounded-3xl">
+                    <h4 class="text-2xl font-bold text-white mb-4">زيادة المبيعات</h4>
+                    <p class="text-gray-400">تحويل التفاعل إلى أرقام فعلية من خلال حملات مدروسة بدقة.</p>
+                </div>
+                <div class="motion-section glass-panel p-8 rounded-3xl sm:col-span-2 lg:col-span-1">
+                    <h4 class="text-2xl font-bold text-white mb-4">حضور مستدام</h4>
+                    <p class="text-gray-400">تطوير استراتيجية رقمية تنمو مع الزمن وتواكب التغيرات السريعة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="py-12">
+            <h2 class="motion-section text-4xl font-bold text-center text-sea-bright mb-16">خطط الاستثمار</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                <div class="motion-section glass-panel p-10 rounded-[35px] text-center border-t-8 border-sea-accent">
+                    <h4 class="text-xl font-bold mb-6 opacity-70">اشتراك شهر واحد</h4>
+                    <div class="text-5xl font-black text-sea-bright mb-6">3,000 <span class="text-lg font-normal text-gray-400">ر.س</span></div>
+                </div>
+                <div class="motion-section glass-panel p-12 rounded-[40px] text-center border-t-8 border-sea-bright shadow-2xl z-10 md:scale-110">
+                    <div class="absolute -top-5 right-1/2 translate-x-1/2 bg-sea-accent text-white px-6 py-2 rounded-full text-sm font-bold shadow-lg">الأكثر اختياراً</div>
+                    <h4 class="text-2xl font-bold mb-6">اشتراك 3 أشهر</h4>
+                    <div class="text-5xl font-black text-white mb-6">6,500 <span class="text-lg font-normal text-gray-400">ر.س</span></div>
+                </div>
+                <div class="motion-section glass-panel p-10 rounded-[35px] text-center border-t-8 border-sea-accent">
+                    <h4 class="text-xl font-bold mb-6 opacity-70">اشتراك 6 أشهر</h4>
+                    <div class="text-5xl font-black text-sea-bright mb-6">10,000 <span class="text-lg font-normal text-gray-400">ر.س</span></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="glass-panel mt-20 py-20 px-6 text-center border-t-2 border-sea-accent/10">
+        <div class="mb-10 animate-float">
+            <div class="logo-frame animate-glow">
+                <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Logo Footer" class="w-20 h-20 object-cover rounded-xl">
+            </div>
+        </div>
+        <div class="mb-12">
+            <a href="https://wa.me/966552809979" target="_blank" rel="noopener noreferrer" class="whatsapp-btn text-white font-bold py-5 px-14 rounded-full text-xl shadow-2xl">
+                تواصل معنا لبدء باقة نسيم
+            </a>
+        </div>
+        <p class="text-gray-400 text-lg">جميع الحقوق محفوظة لدى <span class="text-sea-bright font-bold">shera3 agency</span></p>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.motion-section').forEach(section => {
+            observer.observe(section);
+        });
+
+        window.addEventListener('load', () => {
+            document.querySelectorAll('.motion-section').forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight) {
+                    section.classList.add('visible');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
